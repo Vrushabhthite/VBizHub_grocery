@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VBizHub Grocery Store</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="./imges/android-chrome-512x512.png">
+</head>
+
+<body>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Vegetables</a>
+    <a href="#">Fruits</a>
+    <a href="#">Dairy</a>
+    <a href="#">Snacks</a>
+  </nav>
+
+  <div class="search-container">
+    <input id="searchBox" type="text" placeholder="Search products…">
+    <button>Search</button>
+  </div>
+
+  <div style="text-align:center; margin-top:10px;">
+    <select id="categorySelect">
+      <option value="">Filter by Category</option>
+      <option value="vegetables">Vegetables</option>
+      <option value="fruits">Fruits</option>
+      <option value="dairy">Dairy</option>
+      <option value="snacks">Snacks</option>
+      <option value="grocery">Grocery Essentials</option>
+    </select>
+
+    <select id="sortSelect">
+      <option value="">Sort by</option>
+      <option value="asc">Price: Low to High</option>
+      <option value="desc">Price: High to Low</option>
+      <option value="qualityHigh">Quality: High to Low</option>
+      <option value="qualityLow">Quality: Low to High</option>
+    </select>
+  </div>
+
+  <div class="grid-container">
+
+    <!-- 🌿 VEGETABLES (15 ITEMS) -->
+    <div class="grid-item" data-category="vegetables" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/ked56kw0/vegetable/m/g/n/1-tomato-un-branded-no-original-imafvbt7uzul3twg.jpeg?q=70">
+      <p>Fresh Organic Tomatoes – 1kg</p>
+      <h1>Rs 45</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="vegetables" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kw2fki80/vegetable/h/o/8/1-potato-un-branded-no-original-imag8spyxpeeok4d.jpeg?q=70">
+      <p>Fresh Premium Potatoes – 1kg</p>
+      <h1>Rs 30</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="vegetables" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/ks4yz680/vegetable/9/g/s/1-onion-un-branded-no-original-imag5s8az0k10gk5.jpeg?q=70">
+      <p>Farm Fresh Onions – 1kg</p>
+      <h1>Rs 32</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="vegetables" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kcauaa80/vegetable/d/a/h/capsicum-green-500g-fresho-original-imaftx7fycb3x0w5.jpeg?q=70">
+      <p>Premium Green Capsicum – 500g</p>
+      <h1>Rs 38</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="vegetables" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/ked56kw0/vegetable/q/t/r/1-carrot-orange-un-branded-no-original-imafvbsvsvdfnkxt.jpeg?q=70">
+      <p>Fresh Orange Carrots – 1kg</p>
+      <h1>Rs 60</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="vegetables" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kdnf98w0/vegetable/n/h/7/cucumber-500g-fresho-original-imafugz6qvjy5jcu.jpeg?q=70">
+      <p>Farm Cucumber – 500g</p>
+      <h1>Rs 25</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="vegetables" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kg15ocw0/vegetable/p/j/v/1-beetroot-un-branded-no-original-imafwywvx9kdjvbp.jpeg?q=70">
+      <p>Beetroot (Medium) – 1kg</p>
+      <h1>Rs 40</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="vegetables" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/ked56kw0/vegetable/m/g/n/cabbage-1-pc-fresho-original-imafvbuqjhw3j8n5.jpeg?q=70">
+      <p>Fresh Cabbage – 1pc</p>
+      <h1>Rs 30</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="vegetables" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/jwfa5jk0/vegetable/z/s/q/cauliflower-1-pc-fresho-original-imafh6j3p7rbiga7.jpeg?q=70">
+      <p>Cauliflower (Large) – 1pc</p>
+      <h1>Rs 45</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="vegetables" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kdnf98w0/vegetable/1/p/b/brinjal-purple-500g-fresho-original-imafugz6nw2l5psm.jpeg?q=70">
+      <p>Brinjal (Purple) – 500g</p>
+      <h1>Rs 35</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="vegetables" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kdnf98w0/vegetable/c/f/0/coriander-leaves-100g-fresho-original-imafugz6jj1t42yb.jpeg?q=70">
+      <p>Coriander Leaves – 100g</p>
+      <h1>Rs 15</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="vegetables" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/ks4yz680/vegetable/o/2/j/ladies-finger-500g-fresho-original-imag5s8ahd5s4e4z.jpeg?q=70">
+      <p>Lady Finger (Okra) – 500g</p>
+      <h1>Rs 28</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="vegetables" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kdnf98w0/vegetable/j/e/k/bottle-gourd-1-pc-fresho-original-imafugz6ztusgmmy.jpeg?q=70">
+      <p>Bottle Gourd – 1pc (Medium)</p>
+      <h1>Rs 25</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="vegetables" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kdnf98w0/vegetable/f/g/c/pumpkin-cut-500g-fresho-original-imafugz6z2g8jaxk.jpeg?q=70">
+      <p>Pumpkin (Cut) – 500g</p>
+      <h1>Rs 35</h1>
+      <button>BUY NOW</button>
+    </div>
+        <!-- 🍎 FRUITS (15 ITEMS) -->
+    <div class="grid-item" data-category="fruits" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kcauaa80/fruit/5/y/k/apple-royal-gala-4-pcs-fresho-original-imaftx7fwkazf6jb.jpeg?q=70">
+      <p>Royal Gala Apples – 1kg</p>
+      <h1>Rs 180</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="fruits" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kwcfngw0/fruit/5/p/v/-original-imag9zpf5dyg3m6d.jpeg?q=70">
+      <p>Fresh Cavendish Bananas – 6 Pcs</p>
+      <h1>Rs 40</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="fruits" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kwcfngw0/fruit/w/g/k/-original-imag9zpfshxak2hg.jpeg?q=70">
+      <p>Nagpur Oranges – 1kg</p>
+      <h1>Rs 90</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="fruits" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kwcfngw0/fruit/x/h/q/-original-imag9zpfnsxrwxhv.jpeg?q=70">
+      <p>Premium Grapes (Green Seedless) – 500g</p>
+      <h1>Rs 75</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="fruits" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kwcfngw0/fruit/e/b/o/-original-imag9zpfbsv0n8gn.jpeg?q=70">
+      <p>Pomegranate (Anar) – 1kg</p>
+      <h1>Rs 160</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="fruits" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kwcfngw0/fruit/1/d/z/-original-imag9zpfybrjtqnr.jpeg?q=70">
+      <p>Watermelon Kiran – 1pc (2–3kg)</p>
+      <h1>Rs 85</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="fruits" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kdnf98w0/fruit/x/u/a/muskmelon-1-pc-fresho-original-imafugz6fjrg9k7v.jpeg?q=70">
+      <p>Muskmelon – 1pc</p>
+      <h1>Rs 60</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="fruits" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/ks4yz680/fruit/h/j/o/papaya-medium-1pc-fresho-original-imag5s88f3lnlnfz.jpeg?q=70">
+      <p>Papaya (Medium) – 1pc</p>
+      <h1>Rs 45</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="fruits" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kdnf98w0/fruit/p/1/j/pineapple-1pc-fresho-original-imafugz6bzazkp3j.jpeg?q=70">
+      <p>Pineapple (Large) – 1pc</p>
+      <h1>Rs 90</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="fruits" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kwcfngw0/fruit/b/9/f/-original-imag9zpf2kq3a6sz.jpeg?q=70">
+      <p>Kiwi (Imported) – 3 pcs</p>
+      <h1>Rs 110</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="fruits" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kwcfngw0/fruit/p/f/3/-original-imag9zpfbcscv5h2.jpeg?q=70">
+      <p>Mango Alphonso – 1kg</p>
+      <h1>Rs 250</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="fruits" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kdnf98w0/fruit/n/v/d/guava-1kg-fresho-original-imafugz6jtyqk6q9.jpeg?q=70">
+      <p>Guava White – 1kg</p>
+      <h1>Rs 70</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="fruits" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kdnf98w0/fruit/6/h/3/coconut-1pc-fresho-original-imafugz6m7cq8ftd.jpeg?q=70">
+      <p>Coconut (Fresh) – 1pc</p>
+      <h1>Rs 35</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="fruits" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kwcfngw0/fruit/v/e/6/-original-imag9zpfzq0pmj7g.jpeg?q=70">
+      <p>Blueberries (Imported) – 125g</p>
+      <h1>Rs 190</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="fruits" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kwcfngw0/fruit/s/l/l/-original-imag9zpfv5cjv3ej.jpeg?q=70">
+      <p>Sweet Lime (Mosambi) – 1kg</p>
+      <h1>Rs 80</h1>
+      <button>BUY NOW</button>
+    </div>
+    <!-- 🥛 DAIRY (15 ITEMS) -->
+    <div class="grid-item" data-category="dairy" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kwcfngw0/milk/x/8/b/-original-imag9zgxwnpdt8ah.jpeg?q=70">
+      <p>Amul Full Cream Milk – 1 L</p>
+      <h1>Rs 68</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="dairy" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kql8sy80/butter/o/a/v/butter-500g-amul-original-imag4k82dfud1kvz.jpeg?q=70">
+      <p>Amul Butter (Yellow) – 500 g</p>
+      <h1>Rs 260</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="dairy" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/jxgflow0/cheese/g/y/e/400-processed-cheese-block-amul-original-imafhzchm9me03ra.jpeg?q=70">
+      <p>Amul Processed Cheese Block – 400 g</p>
+      <h1>Rs 210</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="dairy" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kql8sy80/curd/y/g/i/1-dahi-pouch-milky-mist-original-imag4k83kgydb97m.jpeg?q=70">
+      <p>Milky Mist Fresh Curd – 1 kg</p>
+      <h1>Rs 95</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="dairy" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kz043m80/ghee/o/2/d/-original-imagbqqbytsfmmgu.jpeg?q=70">
+      <p>Amul Pure Ghee – 1 L</p>
+      <h1>Rs 530</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="dairy" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kg8avm80/milk/x/0/w/500-toned-milk-pouch-nandini-original-imafwh9fzts8m4wh.jpeg?q=70">
+      <p>Nandini Toned Milk – 500 ml</p>
+      <h1>Rs 27</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="dairy" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kw5ag7k0/paneer/t/c/0/-original-imag8xjfvx8dgkrf.jpeg?q=70">
+      <p>Milky Mist Paneer – 200 g</p>
+      <h1>Rs 85</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="dairy" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/xif0q/cheese/z/7/0/-original-imagp9dd9xse9qfj.jpeg?q=70">
+      <p>Britannia Cheese Slices – 200 g</p>
+      <h1>Rs 130</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="dairy" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/krwec280/milk/j/g/y/1-cow-milk-pouch-nandini-original-imag5gfnqkzcvygn.jpeg?q=70">
+      <p>Nandini Cow Milk – 1 L</p>
+      <h1>Rs 54</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="dairy" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kpodocw0/yogurt/f/x/u/400-set-curd-nestle-a-plus-original-imag3tyj7wubbggw.jpeg?q=70">
+      <p>Nestle A+ Curd – 400 g</p>
+      <h1>Rs 55</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="dairy" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kg8avm80/milk/i/w/a/200-skimmed-milk-tetra-pak-nestle-original-imafwh9fwmz454vu.jpeg?q=70">
+      <p>Nestle Slim Skimmed Milk – 200 ml</p>
+      <h1>Rs 25</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="dairy" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kpodocw0/butter/u/u/a/500-table-butter-amul-original-imag3tyj6zwu2wqb.jpeg?q=70">
+      <p>Amul Table Butter – 500 g</p>
+      <h1>Rs 255</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="dairy" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kdga1zk0/cheese/6/8/o/200-cheddar-cheese-block-amul-original-imafu35nsgpvhr5z.jpeg?q=70">
+      <p>Amul Cheddar Cheese Block – 200 g</p>
+      <h1>Rs 120</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="dairy" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/jm6mjrk0/butter/q/j/d/100-pasteurized-table-butter-amul-original-imaf92ghmah2bdmq.jpeg?q=70">
+      <p>Amul Butter Mini – 100 g</p>
+      <h1>Rs 52</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="dairy" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kogn8cw0/cheese/l/c/l/200-mozzarella-pizza-cheese-amul-original-imag37cdaztqpkye.jpeg?q=70">
+      <p>Amul Mozzarella Pizza Cheese – 200 g</p>
+      <h1>Rs 140</h1>
+      <button>BUY NOW</button>
+    </div>
+
+     <!-- 🍟 SNACKS (15 ITEMS) -->
+
+    <div class="grid-item" data-category="snacks" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/jwfa5jk0/chips/p/u/n/75-potato-chips-classic-salted-lays-original-imafh6jzvzwp8h8p.jpeg?q=70">
+      <p>Lays Classic Salted Potato Chips – 75 g</p>
+      <h1>Rs 20</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="snacks" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/k8t3jbk0/chips/n/g/u/75-green-chutney-style-kurkure-original-imafqpkf5nhk9snj.jpeg?q=70">
+      <p>Kurkure Green Chutney Style – 75 g</p>
+      <h1>Rs 20</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="snacks" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kv1a9ow0/biscuit-cookie/x/f/p/-original-imag8rhyyh9byknk.jpeg?q=70">
+      <p>Britannia Good Day Butter Cookies – 200 g</p>
+      <h1>Rs 35</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="snacks" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kql8sy80/wafers/m/z/i/-original-imag4k87jn3zwphx.jpeg?q=70">
+      <p>Parle Wafers Cream & Onion – 50 g</p>
+      <h1>Rs 10</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="snacks" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/ke353m80/namkeen/s/a/k/180-khatta-meetha-haldiram-s-original-imafuvekffxs1g5z.jpeg?q=70">
+      <p>Haldiram's Khatta Meetha – 180 g</p>
+      <h1>Rs 45</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="snacks" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kql8sy80/biscuit-cookie/x/w/y/-original-imag4k84n8rnssws.jpeg?q=70">
+      <p>Oreo Original Chocolate Cream Biscuit – 120 g</p>
+      <h1>Rs 35</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="snacks" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kql8sy80/chocolate/j/w/b/-original-imag4k8hgx9qy4xb.jpeg?q=70">
+      <p>Dairy Milk Chocolate – 24 g</p>
+      <h1>Rs 20</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="snacks" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/krtc4cw0/chips/8/d/t/-original-imag5yn9tclrans6.jpeg?q=70">
+      <p>Bingo Mad Angles (Achaari Masti) – 96 g</p>
+      <h1>Rs 30</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="snacks" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kk5rgy80/chocolate/0/j/g/-original-imafzkv7jrn8p6p6.jpeg?q=70">
+      <p>KitKat 4 Finger Chocolate – 37.3 g</p>
+      <h1>Rs 30</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="snacks" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/jwfa5jk0/namkeen/q/q/c/200-moong-dal-haldiram-s-original-imafh6jzwszmyhz5.jpeg?q=70">
+      <p>Haldiram's Moong Dal – 200 g</p>
+      <h1>Rs 40</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="snacks" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kgtqhe80/chips/t/r/j/82-potato-chips-salted-lays-original-imafwshp6gny717a.jpeg?q=70">
+      <p>Lays Salted (Big Pack) – 82 g</p>
+      <h1>Rs 25</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="snacks" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/ksj9dow0/chips/j/l/m/24-tomato-tango-smith-jones-original-imag6xjvmpzs3ftf.jpeg?q=70">
+      <p>Smith & Jones Tomato Chips – 24 g</p>
+      <h1>Rs 10</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="snacks" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/krntoy80/chips/w/o/r/80-cream-onion-lays-original-imag5gxf8jh2kq7v.jpeg?q=70">
+      <p>Lays Cream & Onion – 80 g</p>
+      <h1>Rs 30</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="snacks" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/l0e6kcw0/snack-savourie/j/i/o/-original-imagc9y6df3a8zfn.jpeg?q=70">
+      <p>Haldiram's Bhujia Sev – 200 g</p>
+      <h1>Rs 38</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="snacks" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/krtmd8w0/biscuit-cookie/7/b/5/-original-imag5zt8yuefjmqj.jpeg?q=70">
+      <p>Parle G Gold Biscuits – 250 g</p>
+      <h1>Rs 32</h1>
+      <button>BUY NOW</button>
+    </div>
+    
+        <!-- 🛒 GROCERY ESSENTIALS (15 ITEMS) -->
+
+    <div class="grid-item" data-category="grocery" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/krwec280/flour/j/n/u/5-atta-whole-wheat-aashirvaad-original-imag5gfftgrg2yrz.jpeg?q=70">
+      <p>Aashirvaad Whole Wheat Atta – 5 kg</p>
+      <h1>Rs 235</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="grocery" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kesv0y80/rice/p/d/r/5-basmati-rice-economy-fortune-original-imafv67nfmrwsxgt.jpeg?q=70">
+      <p>Fortune Basmati Rice (Economy) – 5 kg</p>
+      <h1>Rs 399</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="grocery" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kevpwnk0/rice-lentil-pulse/d/c/y/1-masoor-dal-tata-sampann-original-imafvgfuzg8vf0rf.jpeg?q=70">
+      <p>Tata Sampann Masoor Dal – 1 kg</p>
+      <h1>Rs 110</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="grocery" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kqidx8w0/rice-lentil-pulse/s/d/q/1-toor-dal-tata-sampann-original-imag49uddqpggu2e.jpeg?q=70">
+      <p>Tata Sampann Toor Dal – 1 kg</p>
+      <h1>Rs 155</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="grocery" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kl6wx3k0/edible-oil/d/1/d/refined-oil-pouch-1-freedom-original-imagye2rtcv54byu.jpeg?q=70">
+      <p>Freedom Refined Sunflower Oil – 1 L</p>
+      <h1>Rs 125</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="grocery" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/ku4ezrk0/salt/z/f/h/-original-imag7c4spbcmt1gp.jpeg?q=70">
+      <p>Tata Salt (Iodized) – 1 kg</p>
+      <h1>Rs 20</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="grocery" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/ked56kw0/sugar/r/o/y/1-sugar-madhur-original-imafvbsvst8PU6.jpeg?q=70">
+      <p>Madhur Pure Sugar – 1 kg</p>
+      <h1>Rs 45</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="grocery" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/ksyz8280/edible-oil/f/i/l/-original-imag6e9qdy8vyxdh.jpeg?q=70">
+      <p>Fortune Soybean Refined Oil – 1 L</p>
+      <h1>Rs 120</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="grocery" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kz7bcsw0/rice-lentil-pulse/n/u/v/-original-imagb54hzpgrhjdd.jpeg?q=70">
+      <p>Chana Dal Premium – 1 kg</p>
+      <h1>Rs 90</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="grocery" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/konmoz80/flour/c/q/9/-original-imag33qd6p9ufp2n.jpeg?q=70">
+      <p>Fortune Besan (Gram Flour) – 1 kg</p>
+      <h1>Rs 75</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="grocery" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kw5ag7k0/spice-masala/t/l/w/-original-imag8xjgqnpvy7yz.jpeg?q=70">
+      <p>Everest Turmeric Powder – 200 g</p>
+      <h1>Rs 40</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="grocery" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kqidx8w0/spice-masala/k/h/8/100-red-chilli-powder-tata-sampann-original-imag49ueyb2c2n9b.jpeg?q=70">
+      <p>Tata Sampann Red Chilli Powder – 100 g</p>
+      <h1>Rs 48</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="grocery" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/xif0q/flour/t/z/l/-original-imagmdhfahg6j8h3.jpeg?q=70">
+      <p>Aashirvaad Sharbati Atta – 2 kg</p>
+      <h1>Rs 110</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="grocery" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/klscivk0/rice-lentil-pulse/0/v/d/1-moong-dal-yellow-fortune-original-imagyvnzvff9j0cy.jpeg?q=70">
+      <p>Fortune Moong Dal Yellow – 1 kg</p>
+      <h1>Rs 125</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="grocery" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/ku1k4280/flour/b/x/c/-original-imag7ge6fctbgqkb.jpeg?q=70">
+      <p>Rajdhani Maida – 1 kg</p>
+      <h1>Rs 45</h1>
+      <button>BUY NOW</button>
+    </div>
+
+        <!-- 🥤 BEVERAGES (15 ITEMS) -->
+
+    <div class="grid-item" data-category="beverages" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/l4d2ljk0/juice/f/5/k/-original-imagf7bgsygcku9z.jpeg?q=70">
+      <p>Real Fruit Juice (Mixed Fruit) – 1 L</p>
+      <h1>Rs 105</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="beverages" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kt7jv680/juice/j/k/6/1-apple-juice-tropicana-original-imag6mcmeqnsff7z.jpeg?q=70">
+      <p>Tropicana Apple Juice – 1 L</p>
+      <h1>Rs 120</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="beverages" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kufuikw0/soft-drink/p/g/c/750-thums-up-original-imag7h2f3gwg3y9g.jpeg?q=70">
+      <p>Thums Up Cold Drink – 750 ml</p>
+      <h1>Rs 40</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="beverages" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/krf91u80/soft-drink/j/t/s/750-coca-cola-original-imag57qwkzgtycnc.jpeg?q=70">
+      <p>Coca Cola – 750 ml</p>
+      <h1>Rs 38</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="beverages" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kufuikw0/soft-drink/z/s/n/750-sprite-original-imag7h2fzh368opr.jpeg?q=70">
+      <p>Sprite Lemon Drink – 750 ml</p>
+      <h1>Rs 38</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="beverages" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/krwec280/health-drink-mix/g/m/h/500-bournvita-cadbury-original-imag5gffzsbmwf75.jpeg?q=70">
+      <p>Cadbury Bournvita Health Drink – 500 g</p>
+      <h1>Rs 215</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="beverages" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kufuikw0/soft-drink/e/6/x/750-limca-original-imag7h2fvsazkdyg.jpeg?q=70">
+      <p>Limca – 750 ml</p>
+      <h1>Rs 35</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="beverages" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/l4d2ljk0/tea/h/7/9/-original-imagf7bgxznxq4ec.jpeg?q=70">
+      <p>Tata Tea Premium – 1 kg</p>
+      <h1>Rs 520</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="beverages" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/ky7lci80/tea/f/x/s/250-red-label-brooke-bond-original-imagahmbhzz8u3sw.jpeg?q=70">
+      <p>Red Label Brooke Bond Tea – 250 g</p>
+      <h1>Rs 135</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="beverages" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/krwec280/tea/c/b/3/100-gold-kt-kim-tea-original-imag5gff6zd4q4am.jpeg?q=70">
+      <p>Kim Tea Gold Dust – 100 g</p>
+      <h1>Rs 45</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="beverages" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kqidx8w0/coffee/y/a/1/200-classic-nescafe-original-imag49udzbx8lso2.jpeg?q=70">
+      <p>Nescafé Classic Coffee – 200 g</p>
+      <h1>Rs 520</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="beverages" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/ktketu80/health-drink-mix/e/l/v/1-complan-complan-original-imag6uwewyfl8y5r.jpeg?q=70">
+      <p>Complan Nutrition Drink – 1 kg</p>
+      <h1>Rs 385</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="beverages" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kufuikw0/soft-drink/k/5/n/750-fanta-original-imag7h2fgq9fjofu.jpeg?q=70">
+      <p>Fanta Orange Drink – 750 ml</p>
+      <h1>Rs 35</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="beverages" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/l4d2ljk0/juice/5/v/o/-original-imagf7bgz2ypk9qa.jpeg?q=70">
+      <p>Real Guava Juice – 1 L</p>
+      <h1>Rs 115</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="beverages" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/ksqeky80/energy-sport-drink/y/n/d/-original-imag68xgbmp77zgf.jpeg?q=70">
+      <p>Gatorade Orange Sports Drink – 500 ml</p>
+      <h1>Rs 50</h1>
+      <button>BUY NOW</button>
+    </div>
+
+        <!-- 🍞 BAKERY (15 ITEMS) -->
+
+    <div class="grid-item" data-category="bakery" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/l2f20sw0/bread/t/g/5/-original-imagd2kqz7qfcjtq.jpeg?q=70">
+      <p>Britannia Whole Wheat Bread – 400 g</p>
+      <h1>Rs 45</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="bakery" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/k8lwaa80/cake/g/7/w/500-chocolate-cake-fresh-bake-original-imafq7pzdsmf26vf.jpeg?q=70">
+      <p>Fresh Bake Chocolate Cake – 500 g</p>
+      <h1>Rs 250</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="bakery" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kf5pzm80/croissant/5/n/q/6-french-butter-croissants-theobroma-original-imafv5jz4e7r3s4h.jpeg?q=70">
+      <p>French Butter Croissants – 6 pcs</p>
+      <h1>Rs 180</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="bakery" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/l0jwbrk0/cake/s/s/8/300-eggless-vanilla-cake-fresh-bake-original-imagccxjfc9td70y.jpeg?q=70">
+      <p>Eggless Vanilla Cake – 300 g</p>
+      <h1>Rs 150</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="bakery" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kn3i1zk0/bun-bread/b/m/g/300-fruit-bun-britannia-original-imagfw3p2yiydsr7.jpeg?q=70">
+      <p>Britannia Fruit Bun – 300 g</p>
+      <h1>Rs 40</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="bakery" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/jhhqlzk0/cookie-biscuit/z/x/6/200-wheat-rusk-200-gm-britannia-original-imaf5z6yzjaa6ih7.jpeg?q=70">
+      <p>Britannia Wheat Rusk – 200 g</p>
+      <h1>Rs 35</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="bakery" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kqidx8w0/bread/c/e/t/400-milk-bread-modern-original-imag49uezmfyzqf8.jpeg?q=70">
+      <p>Modern Milk Bread – 400 g</p>
+      <h1>Rs 45</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="bakery" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kh3qkcw0/pastry/z/g/k/200-choco-pastry-chocolate-pastry-monginis-original-imafx2fdfq8h7ytp.jpeg?q=70">
+      <p>Monginis Chocolate Pastry – 200 g</p>
+      <h1>Rs 80</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="bakery" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kf5pzm80/bun/g/8/g/4-burger-buns-fresho-original-imafv5jzmgyhqbzb.jpeg?q=70">
+      <p>Fresh Burger Buns – 4 pcs</p>
+      <h1>Rs 35</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="bakery" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/k3q76a80/cake/w/v/x/300-eggless-choco-truffle-cake-fresh-bake-original-imafmzuxu3mjhfvq.jpeg?q=70">
+      <p>Eggless Choco Truffle Cake – 300 g</p>
+      <h1>Rs 175</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="bakery" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kqd3p8w0/bread/3/q/s/200-brown-bread-britannia-original-imag4nk8mfsy9nfz.jpeg?q=70">
+      <p>Britannia Brown Bread – 200 g</p>
+      <h1>Rs 30</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="bakery" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kw2fki80/cake/t/e/m/-original-imag8sqfzufs7nqr.jpeg?q=70">
+      <p>Fresh Red Velvet Cake – 500 g</p>
+      <h1>Rs 320</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="bakery" data-quality="fresh">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kr58yvk0/pastry/0/k/3/210-choco-chips-muffins-monginis-original-imag5d5g8njxv86y.jpeg?q=70">
+      <p>Monginis Chocolate Muffins – 2 pcs</p>
+      <h1>Rs 50</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="bakery" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kfyasnk0/cookie-biscuit/b/k/f/200-nutri-choice-digestive-biscuits-britannia-original-imafv5gd5v4z7wtk.jpeg?q=70">
+      <p>Britannia NutriChoice Digestive – 200 g</p>
+      <h1>Rs 40</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="bakery" data-quality="average">
+      <img src="https://rukminim2.flixcart.com/image/416/416/k19lvgw0/buns/s/h/m/250-sweet-bun-modern-original-imafkgq9jvfn90jm.jpeg?q=70">
+      <p>Modern Sweet Bun – 250 g</p>
+      <h1>Rs 25</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <!-- 🌶️ SPICES (15 ITEMS) -->
+
+    <div class="grid-item" data-category="spices" data-quality="premium">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kqidx8w0/masala/y/a/t/100-turmeric-powder-tata-sampann-original-imag49uf2z7w8efw.jpeg?q=70">
+      <p>Tata Sampann Turmeric Powder – 100 g</p>
+      <h1>Rs 32</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="spices" data-quality="premium">
+      <img src="https://rukminim2.flixcart.com/image/416/416/k2dm7bk0/masala/e/g/6/200-red-chilli-powder-aashirvaad-original-imafkpajvykvkr69.jpeg?q=70">
+      <p>Aashirvaad Red Chilli Powder – 200 g</p>
+      <h1>Rs 68</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="spices" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/krntoy80/masala/0/n/v/100-cumin-jeera-black-kitchen-sunrise-original-imag5gxzfm7q347w.jpeg?q=70">
+      <p>Sunrise Jeera (Cumin Seeds) – 100 g</p>
+      <h1>Rs 45</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="spices" data-quality="premium">
+      <img src="https://rukminim2.flixcart.com/image/416/416/ku4ezrk0/masala/q/9/y/100-garam-masala-tata-sampann-original-imag7bcu6yg3hqff.jpeg?q=70">
+      <p>Tata Sampann Garam Masala – 100 g</p>
+      <h1>Rs 78</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="spices" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kflftzk0/masala/b/3/z/200-coriander-dhaniya-powder-mdh-original-imafwkgjchj6z7xz.jpeg?q=70">
+      <p>MDH Dhaniya Powder – 200 g</p>
+      <h1>Rs 55</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="spices" data-quality="standard">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kqidx8w0/masala/c/s/a/50-black-pepper-powder-everest-original-imag49ueaqasuycy.jpeg?q=70">
+      <p>Everest Black Pepper Powder – 50 g</p>
+      <h1>Rs 65</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="spices" data-quality="premium">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kqidx8w0/masala/t/q/v/100-kashmiri-lal-mirch-everest-original-imag49ueht6m2sf8.jpeg?q=70">
+      <p>Everest Kashmiri Red Chilli – 100 g</p>
+      <h1>Rs 82</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="spices" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/ku4ezrk0/masala/g/8/t/100-meat-masala-tata-sampann-original-imag7bcthzbf8z5a.jpeg?q=70">
+      <p>Tata Sampann Meat Masala – 100 g</p>
+      <h1>Rs 72</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="spices" data-quality="standard">
+      <img src="https://rukminim2.flixcart.com/image/416/416/krntoy80/masala/4/w/s/50-asafoetida-hing-mdh-original-imag5gxyq5xjl6pd.jpeg?q=70">
+      <p>MDH Hing (Asafoetida) – 50 g</p>
+      <h1>Rs 64</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="spices" data-quality="premium">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kufuikw0/masala/i/k/c/100-chat-masala-mdh-original-imag7hnsa7tarcdm.jpeg?q=70">
+      <p>MDH Chat Masala – 100 g</p>
+      <h1>Rs 55</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="spices" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kq5iykw0/masala/s/d/t/100-sambar-masala-everest-original-imag49jnghnxjvj2.jpeg?q=70">
+      <p>Everest Sambar Masala – 100 g</p>
+      <h1>Rs 64</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="spices" data-quality="premium">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kufuikw0/masala/q/q/e/100-rajma-masala-mdh-original-imag7hnsfdbe4ruv.jpeg?q=70">
+      <p>MDH Rajma Masala – 100 g</p>
+      <h1>Rs 62</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="spices" data-quality="standard">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kufuikw0/masala/g/z/m/100-tandoori-chicken-masala-everest-original-imag7hnsggx5gk39.jpeg?q=70">
+      <p>Everest Tandoori Masala – 100 g</p>
+      <h1>Rs 78</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="spices" data-quality="good">
+      <img src="https://rukminim2.flixcart.com/image/416/416/krntoy80/masala/7/b/f/100-kitchen-king-everest-original-imag5gxz9sm9z6wp.jpeg?q=70">
+      <p>Everest Kitchen King – 100 g</p>
+      <h1>Rs 72</h1>
+      <button>BUY NOW</button>
+    </div>
+
+    <div class="grid-item" data-category="spices" data-quality="premium">
+      <img src="https://rukminim2.flixcart.com/image/416/416/kufuikw0/masala/f/6/3/200-biryani-masala-mdh-original-imag7hnsemqp4sna.jpeg?q=70">
+      <p>MDH Biryani Masala – 200 g</p>
+      <h1>Rs 110</h1>
+      <button>BUY NOW</button>
+    </div>
+
+
+  </div>
+
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
